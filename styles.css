@@ -18,13 +18,13 @@ ul {
 }
 
 table {
-    box-shadow: 5px 5px red;
+    box-shadow: 5px 5px seagreen;
     background-color: white;
     color: black;
 }
 
 th, td {
-    border: 1px solid red;
+    border: 1px solid seagreen;
     padding: 10px;
 }
 

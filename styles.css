@@ -18,16 +18,16 @@ ul {
 }
 
 table {
-    box-shadow: 5px 5px seagreen;
-    background-color: white;
-    color: black;
+    border-collapse: collapse;
 }
 
 th, td {
-    border: 1px solid seagreen;
+    text-align: left;
+    vertical-align: top;
     padding: 10px;
+    border: 1px solid yellow;
+    border-collapse: collapse;
 }
-
 
 
 .clickable:hover {
@@ -39,7 +39,7 @@ th, td {
     color: seagreen;
     justify-self: left;
     margin: 0px;
-    align-self: center;
+    align-self: center; /* vertical alignment */
 }
 
 #title {
@@ -120,4 +120,18 @@ th, td {
     50% { transform: rotate(180deg) }
     75% { transform: rotate(270deg) }
     100% { transform: rotate(360deg) }
+}
+
+
+#contact_form {
+    text-align: center;
+    justify-self: center;
+    border: solid 2px white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.hw_nav {
+    color: crimson;
+    font-size: large;
 }

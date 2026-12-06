@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html>
+
+  <head>
+    <link rel="stylesheet" type="text/css" href="../styles.css" />
+    <script src="../main.js" defer></script>
+    <meta charset="UTF-8">
+  </head>
+
+
+
+  <body style="text-align: center;">
+
+    <form id="contact_form" action="https://httpbin.org/get" method="get">
+      <h2 style="margin-top: 5px;">Contact Form</h2>
+      <table>
+        <tr>
+          <td><input id="name" type="text" name="name" placeholder="Name" required><span style="color: #FF0000"> *</span></td>
+          <td><input id="age" type="number" name="age" placeholder="Age"></td>
+          <td><input id="email" type="email" name="email" placeholder="E-Mail" required><span style="color: #FF0000"> *</span></td>
+        </tr>
+        <tr>
+          <td>
+            <p>Gender:</p>
+            <input id="female" type="radio" name="gender" value="female"> <label for="female">Female</label><br>
+            <input id="nonbinary" type="radio" name="gender" value="nonbinary"> <label for="nonbinary">Non-binary</label><br>
+            <input id="male" type="radio" name="gender" value="male"> <label for="male">Male</label><br>
+            <input id="secret" type="radio" name="gender" value="secret"> <label for="secret"><i>Confidential</i></label>
+          </td>
+          <td>
+            <p>Interests:</p>
+            <input id="reading" type="checkbox" name="interests" value="reading"> <label for="reading">Reading</label><br>
+            <input id="video_games" type="checkbox" name="interests" value="video_games"> <label for="video_games">Video Games</label><br>
+            <input id="travelling" type="checkbox" name="interests" value="travelling"> <label for="travelling">Travelling</label><br>
+            <input id="cooking" type="checkbox" name="interests" value="cooking"> <label for="cooking">Cooking</label><br>
+            <input id="gardening" type="checkbox" name="interests" value="gardening"> <label for="gardening">Gardening</label><br>
+            <input id="fitness" type="checkbox" name="interests" value="fitness"> <label for="fitness">Fitness</label><br>
+            <input id="music" type="checkbox" name="interests" value="music"> <label for="music">Music</label><br>
+          </td>
+          <td>
+            <p>Continent:</p>
+            <select id="countinent_select" name="continent">
+              <option value="">Select your continent...</option>
+              <option value="europe">Europe</option>
+              <option value="africa">Africa</option>
+              <option value="asia">Asia</option>
+              <option value="oceania">Oceania</option>
+              <option value="north_america">North America</option>
+              <option value="south_america">South America</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+      <br>
+      <button type="submit">Submit</button>
+    </form>
+    <br>
+    <form action="https://www.google.com/search" method="get" target="_blank">
+      <input type="text" name="q"> <button type="submit">Google Search</button>
+    </form>
+    <br>
+    <a class="hw_nav" href="hw_compliance.html">Go Back</a>
+
+  </body>
+
+</html>
